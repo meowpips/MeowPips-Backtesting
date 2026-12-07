@@ -1,0 +1,21 @@
+{
+  "name": "meowpips-backtesting",
+  "version": "1.0.0",
+  "description": "Local EURUSD candle replay and simulated trading",
+  "main": "index.js",
+  "scripts": {
+    "start": "npm run build && node server.cjs",
+    "test": "node engine.test.cjs && node toolbar.test.cjs && node forecasting.test.mjs && node menu.test.cjs",
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "lightweight-charts": "5.2.1",
+    "lightweight-charts-drawing": "0.6.0",
+    "technicalindicators": "3.1.0"
+  }
+}

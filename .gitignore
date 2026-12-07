@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.env
+.env.*
+/Data/
+/tools/truefx-downloader/
+/chart.bundle.js
+/chart.bundle.js.LEGAL.txt
+/*-preview*.png
+/*-full.png
+/official-tradingview-toolbar.png
+meowpips-*.json
+meowpips-trades.csv
